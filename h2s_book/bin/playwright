@@ -1,0 +1,7 @@
+#!/Users/apple/自我学习/AL-ML暑期学习/Holland2Stay-auto-find-available-room-can-not-auto_book-/h2s_book/bin/python
+import sys
+from playwright.__main__ import main
+if __name__ == '__main__':
+    if sys.argv[0].endswith('.exe'):
+        sys.argv[0] = sys.argv[0][:-4]
+    sys.exit(main())
